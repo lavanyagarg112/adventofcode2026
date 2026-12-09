@@ -1,5 +1,6 @@
 fh = open("/Users/lavanya/Documents/adventofcode2026/day4/part1/input.txt", "r")
 # fh = open("/Users/lavanya/Documents/adventofcode2026/day4/part1/sample_input.txt", "r")
+# fh = open("/Users/lavanya/Documents/adventofcode2026/day4/part1/otherinput.txt", "r")
 lines = fh.readlines()
 fh.close()
 
@@ -10,7 +11,7 @@ for line in lines:
         parts = []
         for i in range(0, len(l), seq_length):
             parts.append(l[i:i+seq_length])
-        print(parts)
+        # print(parts)
         ind = len(max(parts, key=len))
         stop = False
         # print(ind)
@@ -31,4 +32,6 @@ for line in lines:
         else:
             break
     result += seq_length
+    # print(len(l))
+    # print(result)
     print(l, result)
